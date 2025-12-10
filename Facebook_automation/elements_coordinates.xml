@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<elements>
+    <element name="facebook_logo" type="image">
+        <coordinates x_percent="0.5" y_percent="0.18"/>
+        <description>Facebook logo at top</description>
+    </element>
+
+    <element name="language_selector" type="textview">
+        <coordinates x_percent="0.5" y_percent="0.38"/>
+        <description>Language selector</description>
+    </element>
+
+    <element name="email_or_phone_input" type="edittext">
+        <coordinates x_percent="0.5" y_percent="0.43"/>
+        <description>Email/Phone input field</description>
+    </element>
+
+    <element name="password_input" type="edittext">
+        <coordinates x_percent="0.5" y_percent="0.52"/>
+        <description>Password input field</description>
+    </element>
+
+    <element name="login_button" type="button">
+        <coordinates x_percent="0.5" y_percent="0.61"/>
+        <description>Log in button</description>
+    </element>
+
+    <element name="forgot_password_link" type="textview">
+        <coordinates x_percent="0.5" y_percent="0.68"/>
+        <description>Forgot password link</description>
+    </element>
+
+    <element name="create_account_button" type="button">
+        <coordinates x_percent="0.5" y_percent="0.85"/>
+        <description>Create new account button</description>
+    </element>
+
+    <element name="meta_logo" type="image">
+        <coordinates x_percent="0.5" y_percent="0.92"/>
+        <description>Meta logo at bottom</description>
+    </element>
+</elements>

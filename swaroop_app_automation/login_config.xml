@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<loginTests>
+
+    <elements>
+        <element name="username" locator="com.example.swaroop:id/etUsername" type="id"/>
+        <element name="password" locator="com.example.swaroop:id/etPassword" type="id"/>
+        <element name="login_button" locator="com.example.swaroop:id/btnLogin" type="id"/>
+
+        <!-- For toast / result validation (optional) -->
+        <element name="toast_success" locator="login successful" type="text"/>
+        <element name="toast_error" locator="invalid" type="text"/>
+    </elements>
+
+    <testcases>
+
+        <!-- ✅ Positive Test -->
+        <testcase name="valid_login">
+            <steps>username=admin, password=Pass@123, click=login_button</steps>
+            <expected>success</expected>
+        </testcase>
+
+        <!-- ❌ Wrong password -->
+        <testcase name="invalid_password">
+            <steps>username=admin, password=wrongpass, click=login_button</steps>
+            <expected>error</expected>
+        </testcase>
+
+        <!-- ❌ Wrong username -->
+        <testcase name="invalid_username">
+            <steps>username=wronguser, password=Pass@123, click=login_button</steps>
+            <expected>error</expected>
+        </testcase>
+
+        <!-- ⚠️ Empty username -->
+        <testcase name="empty_username">
+            <steps>password=Pass@123, click=login_button</steps>
+            <expected>error</expected>
+        </testcase>
+
+        <!-- ⚠️ Empty password -->
+        <testcase name="empty_password">
+            <steps>username=admin, click=login_button</steps>
+            <expected>error</expected>
+        </testcase>
+
+        <!-- ⚠️ Both empty -->
+        <testcase name="empty_both">
+            <steps>click=login_button</steps>
+            <expected>error</expected>
+        </testcase>
+
+        <!-- ⚠️ Password masking check -->
+        <testcase name="password_masking">
+            <steps>password=Pass@123</steps>
+            <expected>masked</expected>
+        </testcase>
+
+        <!-- 🧪 Special characters -->
+        <testcase name="special_chars_username">
+            <steps>username=test@#$, password=Pass@123, click=login_button</steps>
+            <expected>error</expected>
+        </testcase>
+
+        <!-- 🧪 SQL injection attempt -->
+        <testcase name="sql_injection">
+            <steps>username=' OR 1=1 -- , password=anything, click=login_button</steps>
+            <expected>error</expected>
+        </testcase>
+
+    </testcases>
+
+</loginTests>
