@@ -1,0 +1,8 @@
+﻿resource_id,content_desc,text,class,bounds,clickable,focusable,enabled,locator_type,locator_value
+com.example.swaroop:id/action_bar_root,,,android.widget.LinearLayout,"[0,70][720,1411]",false,false,true,id,com.example.swaroop:id/action_bar_root
+android:id/content,,,android.widget.FrameLayout,"[0,70][720,1411]",false,false,true,id,android:id/content
+com.example.swaroop:id/etUsername,,Username,android.widget.EditText,"[48,587][672,684]",true,true,true,id,com.example.swaroop:id/etUsername
+com.example.swaroop:id/etPassword,,Password,android.widget.EditText,"[48,708][672,805]",true,true,true,id,com.example.swaroop:id/etPassword
+com.example.swaroop:id/btnLogin,,Login,android.widget.Button,"[48,845][672,947]",true,true,true,id,com.example.swaroop:id/btnLogin
+android:id/statusBarBackground,,,android.view.View,"[0,0][720,70]",false,false,true,id,android:id/statusBarBackground
+android:id/navigationBarBackground,,,android.view.View,"[0,0][0,0]",false,false,true,id,android:id/navigationBarBackground

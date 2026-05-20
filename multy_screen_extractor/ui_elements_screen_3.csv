@@ -1,0 +1,41 @@
+﻿screen,resource_id,content_desc,text,class,bounds,clickable,focusable,enabled,locator_type,locator_value
+3,com.apprikart.kidsWallet:id/action_bar_root,,,android.widget.LinearLayout,"[0,0][1080,2408]",false,false,true,id,com.apprikart.kidsWallet:id/action_bar_root
+3,android:id/content,,,android.widget.FrameLayout,"[0,0][1080,2408]",false,false,true,id,android:id/content
+3,com.apprikart.kidsWallet:id/nav_host_fragment,,,android.widget.FrameLayout,"[0,70][1080,2115]",false,false,true,id,com.apprikart.kidsWallet:id/nav_host_fragment
+3,com.apprikart.kidsWallet:id/headerLayout,,,android.widget.LinearLayout,"[0,70][1080,371]",false,false,true,id,com.apprikart.kidsWallet:id/headerLayout
+3,,,"Its time
+for some fun",android.widget.TextView,"[54,155][489,368]",false,false,true,xpath,"//*[@text='Its time
+for some fun']"
+3,com.apprikart.kidsWallet:id/notificationIcon,,,android.widget.ImageView,"[849,266][917,334]",false,false,true,id,com.apprikart.kidsWallet:id/notificationIcon
+3,com.apprikart.kidsWallet:id/tvCoinBalance,,10,android.widget.TextView,"[951,274][992,325]",false,false,true,id,com.apprikart.kidsWallet:id/tvCoinBalance
+3,com.apprikart.kidsWallet:id/rvParentGames,,,androidx.recyclerview.widget.RecyclerView,"[0,416][1080,2115]",false,true,true,id,com.apprikart.kidsWallet:id/rvParentGames
+3,com.apprikart.kidsWallet:id/ivGamePreview,Game Preview,,android.widget.ImageView,"[90,461][990,866]",false,false,true,id,com.apprikart.kidsWallet:id/ivGamePreview
+3,,Coin Icon,,android.widget.ImageView,"[842,515][887,560]",false,false,true,accessibility_id,Coin Icon
+3,com.apprikart.kidsWallet:id/tvCoinCost,,10,android.widget.TextView,"[898,508][932,567]",false,false,true,id,com.apprikart.kidsWallet:id/tvCoinCost
+3,com.apprikart.kidsWallet:id/tvGameName,,Fruit Ninja,android.widget.TextView,"[90,907][323,984]",false,false,true,id,com.apprikart.kidsWallet:id/tvGameName
+3,com.apprikart.kidsWallet:id/watchVideo,,Watch Preview,android.widget.Button,"[647,900][990,984]",true,true,true,id,com.apprikart.kidsWallet:id/watchVideo
+3,com.apprikart.kidsWallet:id/ivGamePreview,Game Preview,,android.widget.ImageView,"[90,1126][990,1531]",false,false,true,id,com.apprikart.kidsWallet:id/ivGamePreview
+3,,Coin Icon,,android.widget.ImageView,"[842,1180][887,1225]",false,false,true,accessibility_id,Coin Icon
+3,com.apprikart.kidsWallet:id/tvCoinCost,,10,android.widget.TextView,"[898,1173][932,1232]",false,false,true,id,com.apprikart.kidsWallet:id/tvCoinCost
+3,com.apprikart.kidsWallet:id/tvGameName,,Ludo,android.widget.TextView,"[90,1572][201,1649]",false,false,true,id,com.apprikart.kidsWallet:id/tvGameName
+3,com.apprikart.kidsWallet:id/watchVideo,,Watch Preview,android.widget.Button,"[647,1565][990,1649]",true,true,true,id,com.apprikart.kidsWallet:id/watchVideo
+3,com.apprikart.kidsWallet:id/ivGamePreview,Game Preview,,android.widget.ImageView,"[90,1791][990,2115]",false,false,true,id,com.apprikart.kidsWallet:id/ivGamePreview
+3,,Coin Icon,,android.widget.ImageView,"[842,1845][887,1890]",false,false,true,accessibility_id,Coin Icon
+3,com.apprikart.kidsWallet:id/tvCoinCost,,10,android.widget.TextView,"[898,1838][932,1897]",false,false,true,id,com.apprikart.kidsWallet:id/tvCoinCost
+3,com.apprikart.kidsWallet:id/bottomNavigation,,,android.widget.FrameLayout,"[0,2115][1080,2273]",false,false,true,id,com.apprikart.kidsWallet:id/bottomNavigation
+3,com.apprikart.kidsWallet:id/nav_chores,Home,,android.widget.FrameLayout,"[0,2115][360,2273]",true,true,true,id,com.apprikart.kidsWallet:id/nav_chores
+3,com.apprikart.kidsWallet:id/navigation_bar_item_labels_group,,,android.view.ViewGroup,"[123,2203][236,2273]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_labels_group
+3,com.apprikart.kidsWallet:id/navigation_bar_item_small_label_view,,Home,android.widget.TextView,"[123,2203][236,2257]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_small_label_view
+3,com.apprikart.kidsWallet:id/navigation_bar_item_icon_container,,,android.widget.FrameLayout,"[146,2138][214,2206]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_icon_container
+3,com.apprikart.kidsWallet:id/navigation_bar_item_icon_view,,,android.widget.ImageView,"[146,2138][214,2206]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_icon_view
+3,com.apprikart.kidsWallet:id/nav_games,Games,,android.widget.FrameLayout,"[360,2115][720,2273]",false,true,true,id,com.apprikart.kidsWallet:id/nav_games
+3,com.apprikart.kidsWallet:id/navigation_bar_item_labels_group,,,android.view.ViewGroup,"[474,2203][606,2273]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_labels_group
+3,com.apprikart.kidsWallet:id/navigation_bar_item_large_label_view,,Games,android.widget.TextView,"[482,2208][598,2255]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_large_label_view
+3,com.apprikart.kidsWallet:id/navigation_bar_item_icon_container,,,android.widget.FrameLayout,"[506,2144][574,2212]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_icon_container
+3,com.apprikart.kidsWallet:id/navigation_bar_item_icon_view,,,android.widget.ImageView,"[506,2144][574,2212]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_icon_view
+3,com.apprikart.kidsWallet:id/nav_profile,Profile,,android.widget.FrameLayout,"[720,2115][1080,2273]",true,true,true,id,com.apprikart.kidsWallet:id/nav_profile
+3,com.apprikart.kidsWallet:id/navigation_bar_item_labels_group,,,android.view.ViewGroup,"[838,2203][962,2273]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_labels_group
+3,com.apprikart.kidsWallet:id/navigation_bar_item_small_label_view,,Profile,android.widget.TextView,"[838,2203][962,2257]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_small_label_view
+3,com.apprikart.kidsWallet:id/navigation_bar_item_icon_container,,,android.widget.FrameLayout,"[866,2138][934,2206]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_icon_container
+3,com.apprikart.kidsWallet:id/navigation_bar_item_icon_view,,,android.widget.ImageView,"[866,2138][934,2206]",false,false,true,id,com.apprikart.kidsWallet:id/navigation_bar_item_icon_view
+3,android:id/navigationBarBackground,,,android.view.View,"[0,2273][1080,2408]",false,false,true,id,android:id/navigationBarBackground

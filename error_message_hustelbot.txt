@@ -1,0 +1,305 @@
+❌ WhatsApp Marketing Message — Complete Failure Reasons List
+
+🔷 CATEGORY A: Recipient-Side Failures
+A1 — Number Not on WhatsApp
+Error Code : 131026
+Reason     : Recipient phone number is not registered on WhatsApp
+Impact     : Message not delivered — zero delivery
+Fix        : Clean contact list — verify numbers before campaign
+A2 — User Not Accepted Meta Terms of Service
+Error Code : 131026
+Reason     : Recipient has not accepted Meta's latest
+             Terms of Service and Privacy Policy
+Impact     : Message appears sent but NOT delivered
+Fix        : Cannot force — remove from list or try
+             alternate channel
+A3 — Outdated WhatsApp Version
+Error Code : 131026
+Reason     : Recipient using old/outdated WhatsApp version
+             that cannot render advanced message formats
+             (buttons, links, carousels)
+Impact     : Message not delivered or partially rendered
+Fix        : Send plain text utility message first
+             If delivered → user has outdated app
+             Ask user to update WhatsApp
+A4 — User Blocked Your Business
+Error Code : 131026
+Reason     : Recipient has manually blocked your
+             WhatsApp business number
+Impact     : Permanent delivery failure to that user
+Fix        : Cannot fix — remove from contact list
+             Review why users are blocking you
+             Improve content quality
+A5 — Recipient in Restricted Country
+Error Code : 131026
+Reason     : Recipient is located in a country under
+             Meta sanctions or restrictions
+Impact     : Complete delivery block
+Fix        : Cannot fix — remove restricted country
+             numbers from your list
+A6 — Sender and Recipient Same Number
+Error Code : 131026
+Reason     : Your business number and recipient number
+             are identical — cannot message yourself
+Impact     : Immediate failure
+Fix        : Check your contact list for your own number
+             Remove it before sending campaign
+
+🔷 CATEGORY B: Meta Policy Failures
+B1 — Per-User Frequency Cap
+Error Code : 131049
+Reason     : User has received too many marketing messages
+             from multiple businesses in a short period
+             Meta protects users from message overload
+             Exact limit is dynamic — not disclosed by Meta
+Impact     : Your message NOT delivered
+             Even if first time messaging this user
+Fix        : Do NOT retry immediately
+             Wait 24 hours → retry
+             If still fails → wait 48 hours → retry
+             Gradually increase retry intervals
+             Alternative: Send utility message instead
+             (Utility is NOT affected by frequency cap)
+
+WhatsApp has found that per-user marketing template limits maximize marketing message engagement and improve the user experience. This limit helps WhatsApp users find business messaging more valuable and feel less like they receive too many business messages. The per-user marketing limit adapts automatically over time based on a person's recent engagement levels. Whatsboost
+
+B2 — US Number Marketing Block
+Error Code : 131049
+Reason     : Meta has paused ALL marketing template
+             delivery to US phone numbers (+1)
+             No scheduled lift date announced
+Impact     : 100% delivery failure for US numbers
+Fix        : Cannot fix — Meta policy decision
+             Remove all US (+1) numbers from
+             marketing campaigns
+             Use other channels for US users
+             Utility/Service messages still work for US
+B3 — Meta Experiment Group (1% Users)
+Error Code : 130472
+Reason     : Recipient is part of Meta's internal
+             Marketing Message Experiment
+             Affects roughly 1% of all WhatsApp users
+             Started June 14, 2023 — still ongoing
+Impact     : Marketing message not delivered
+             Even repeated retries will fail
+Fix        : Cannot fix — no opt-out or whitelist
+             Contact user via alternate channel
+             Ask them to message YOU on WhatsApp
+             Once they message you → 24hr service
+             window opens → you can reply freely
+B4 — Read Rate Too Low (Account Level Block)
+Error Code : Account-wide restriction
+Reason     : Majority of your messages are going unread
+             Meta enforces account-level messaging block
+             Rolled out globally in 2025
+Impact     : Entire account's marketing delivery
+             gets blocked — not just one campaign
+Fix        : Pause all marketing campaigns immediately
+             Review and improve template content
+             Re-engage existing opted-in users first
+             Gradually resume with better content
+B5 — Template Pacing Failure
+Error Code : No specific code — campaign paused
+Reason     : Meta sends small batch first
+             Negative feedback received in 30min window
+             (High blocks/reports/ignores in test batch)
+Impact     : Remaining campaign messages DROPPED
+             Not delivered to remaining contacts
+Fix        : Review template content and tone
+             Check if audience is properly opted-in
+             Resubmit campaign after improving template
+
+🔷 CATEGORY C: Account & Tier Failures
+C1 — Daily Tier Limit Exceeded
+Error Code : Tier limit rejection
+Reason     : Your portfolio has hit daily messaging cap
+             Tier 0  = 250 conversations/day
+             Tier 1  = 1,000 conversations/day
+             Tier 2  = 10,000 conversations/day
+             Tier 3  = 100,000 conversations/day
+Impact     : Messages beyond limit rejected — not charged
+             But not delivered either
+Fix        : Wait for next 24 hour window to reset
+             Complete business verification to scale tier
+             Monitor portfolio limit via WhatsApp Manager
+             Set webhook alerts before hitting cap
+C2 — Display Name Not Approved
+Error Code : 131037
+Reason     : 555 Meta-generated number used without
+             an approved display name
+             OR display name pending/rejected
+Impact     : Cannot send any message at all
+Fix        : Submit display name for approval
+             Wait 1–3 days for Meta review
+             Ensure name matches your business identity
+             Avoid generic names like "Support" or "Agent"
+C3 — Payment / Billing Issue
+Error Code : 131042
+Reason     : Payment method missing, expired, or
+             credit limit exceeded on your account
+Impact     : All message sending blocked
+Fix        : Go to WhatsApp Manager → Billing
+             Update or add valid payment method
+             Clear any outstanding dues
+             Check credit line limits
+C4 — Phone Number Registration Error
+Error Code : Registration error
+Reason     : Number was not properly deregistered
+             from previous WhatsApp account
+             Incomplete deregistration attempt
+Impact     : Cannot send messages from this number
+Fix        : Complete full deregistration process
+             Wait 24 hours after deregistration
+             Re-register number on API cleanly
+C5 — Account in Maintenance Mode
+Error Code : Maintenance error
+Reason     : WhatsApp Business Account temporarily
+             unavailable due to maintenance
+Impact     : Temporary delivery failure
+Fix        : Check WhatsApp Business Platform
+             Status page for outage info
+             Wait and retry after maintenance ends
+
+🔷 CATEGORY D: Template-Related Failures
+D1 — Template Does Not Exist
+Error Code : 132000
+Reason     : Template name wrong OR
+             Template not approved yet OR
+             Template deleted but still referenced
+Impact     : Message not sent at all
+Fix        : Check template name spelling exactly
+             Verify template approval status
+             Check correct language code selected
+             Resubmit template if needed
+D2 — Template Parameter Mismatch
+Error Code : 132012
+Reason     : Wrong number of variables sent
+             Template has {{1}} {{2}} {{3}}
+             But you only sent 2 variable values
+Impact     : API call fails — message not sent
+Fix        : Match exact number of variables
+             Check template structure carefully
+             Correct variable count in API call
+D3 — Template Hydrated Text Too Long
+Error Code : 132015
+Reason     : After filling in variables, final message
+             exceeds WhatsApp character limit
+Impact     : Message not sent
+Fix        : Shorten base template text
+             Reduce variable content length
+             Split into shorter messages
+D4 — Template Format Character Policy Violated
+Error Code : 132016
+Reason     : Template contains unsupported formatting
+             or characters not allowed by WhatsApp
+Impact     : Template rejected or message not sent
+Fix        : Remove special characters
+             Follow WhatsApp formatting guidelines
+             Resubmit corrected template
+D5 — Template Reclassified by Meta
+Error Code : No specific code — billing/reach change
+Reason     : You submitted as Utility but Meta
+             reclassified it as Marketing
+             Triggers when promotional elements
+             detected (offers, links, discounts)
+Impact     : Higher pricing charged
+             Stricter frequency cap now applies
+             Reach reduced significantly
+Fix        : Remove promotional language from utility
+             templates
+             Keep utility templates purely transactional
+             Resubmit as separate marketing template
+             if promotional content needed
+
+🔷 CATEGORY E: Media-Related Failures
+E1 — Media Upload Failed
+Error Code : 131053
+Reason     : Image/video/document upload failed
+             File size too large (over 100MB)
+             Unsupported file format
+             File corrupted or integrity check failed
+Impact     : Message with media not delivered
+Fix        : Compress media to under 10MB
+             Convert images → JPG
+             Convert videos → MP4
+             Convert documents → PDF
+             Re-upload and retry
+E2 — Media Download Failed (Recipient Side)
+Error Code : 131052
+Reason     : Recipient device could not download
+             media file included in message
+             URL invalid or media server down
+Impact     : Message delivered but media not shown
+Fix        : Verify media URL is publicly accessible
+             Check media server uptime
+             Use direct URL — not redirected links
+             Compress file size for better delivery
+
+🔷 CATEGORY F: API & Technical Failures
+F1 — Re-engagement Required
+Error Code : 131047
+Reason     : More than 24 hours passed since
+             recipient last replied to your number
+             Cannot send free-form message anymore
+Impact     : Free-form message rejected
+Fix        : Switch to approved template message
+             Use marketing or utility template
+             to re-initiate the conversation
+F2 — Rate Limit Hit (Per Second)
+Error Code : Rate limit error
+Reason     : Sending too many messages per second
+             Exceeded API throughput limit
+             for your registered phone number
+Impact     : Messages queued or dropped
+Fix        : Slow down send rate
+             Implement message queuing system
+             Stagger campaign sends over time
+             Improve message quality to increase
+             allowed throughput automatically
+F3 — Business-User Pair Rate Limit
+Error Code : Pair rate limit
+Reason     : Too many messages sent from your business
+             to the SAME recipient in short period
+             (More than 2 marketing messages/24hrs)
+Impact     : Additional messages to same user blocked
+Fix        : Wait for user to reply first
+             Limit to max 2 marketing messages per
+             user per 24 hour period
+             Space out follow-up messages
+F4 — Permission Revoked
+Error Code : 200
+Reason     : App permissions revoked or not granted
+             Access token expired or invalid
+             System user token not configured
+Impact     : All API calls fail
+Fix        : Check access token validity
+             Regenerate system user token
+             Verify app permissions in Meta dashboard
+             Ensure permanent token used (not 24hr token)
+F5 — Missing Required Parameter
+Error Code : 100
+Reason     : API request missing mandatory fields
+             Wrong syntax or formatting
+             Invalid parameter values
+Impact     : API call rejected — message not sent
+Fix        : Review API request structure
+             Check all required parameters present
+             Validate request format before sending
+F6 — Service Temporarily Unavailable
+Error Code : Service error
+Reason     : WhatsApp server temporarily down
+             Meta infrastructure maintenance
+             Temporary outage or overload
+Impact     : Messages fail temporarily
+Fix        : Check WhatsApp Business Platform
+             Status page → business.whatsapp.com/status
+             Wait 10 minutes then retry
+             Raise support ticket if persists
+F7 — Unknown Error
+Error Code : 131000
+Reason     : Unknown internal error
+             Cannot be diagnosed from error alone
+Impact     : Message not sent
+Fix        : Wait 10 minutes → retry once
+             If persists → raise Meta support ticket
+             Check WhatsApp platform status page

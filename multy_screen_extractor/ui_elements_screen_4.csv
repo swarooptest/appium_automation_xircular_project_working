@@ -1,0 +1,16 @@
+﻿screen,resource_id,content_desc,text,class,bounds,clickable,focusable,enabled,locator_type,locator_value
+4,com.apprikart.kidsWallet:id/action_bar_root,,,android.widget.FrameLayout,"[0,0][1080,2273]",false,false,true,id,com.apprikart.kidsWallet:id/action_bar_root
+4,android:id/content,,,android.widget.FrameLayout,"[0,0][1080,2273]",false,false,true,id,android:id/content
+4,com.apprikart.kidsWallet:id/container,,,android.widget.FrameLayout,"[0,0][1080,2273]",false,false,true,id,com.apprikart.kidsWallet:id/container
+4,com.apprikart.kidsWallet:id/coordinator,,,android.view.ViewGroup,"[0,70][1080,2273]",false,false,true,id,com.apprikart.kidsWallet:id/coordinator
+4,com.apprikart.kidsWallet:id/touch_outside,,,android.view.View,"[0,70][1080,2273]",true,false,true,id,com.apprikart.kidsWallet:id/touch_outside
+4,com.apprikart.kidsWallet:id/design_bottom_sheet,,,android.widget.FrameLayout,"[0,1588][1080,2273]",false,false,true,id,com.apprikart.kidsWallet:id/design_bottom_sheet
+4,,,Select a Child,android.widget.TextView,"[45,1633][1035,1721]",false,false,true,xpath,//*[@text='Select a Child']
+4,com.apprikart.kidsWallet:id/recyclerChildList,,,androidx.recyclerview.widget.RecyclerView,"[45,1744][1035,2228]",false,true,true,id,com.apprikart.kidsWallet:id/recyclerChildList
+4,com.apprikart.kidsWallet:id/imageChild,,,android.widget.ImageView,"[101,1789][219,1907]",false,false,true,id,com.apprikart.kidsWallet:id/imageChild
+4,com.apprikart.kidsWallet:id/textChildName,,yellow,android.widget.TextView,"[253,1809][401,1886]",false,false,true,id,com.apprikart.kidsWallet:id/textChildName
+4,com.apprikart.kidsWallet:id/imageArrow,Go,,android.widget.ImageView,"[911,1814][979,1882]",false,false,true,id,com.apprikart.kidsWallet:id/imageArrow
+4,com.apprikart.kidsWallet:id/imageChild,,,android.widget.ImageView,"[101,2031][219,2149]",false,false,true,id,com.apprikart.kidsWallet:id/imageChild
+4,com.apprikart.kidsWallet:id/textChildName,,car,android.widget.TextView,"[253,2051][329,2128]",false,false,true,id,com.apprikart.kidsWallet:id/textChildName
+4,com.apprikart.kidsWallet:id/imageArrow,Go,,android.widget.ImageView,"[911,2056][979,2124]",false,false,true,id,com.apprikart.kidsWallet:id/imageArrow
+4,android:id/navigationBarBackground,,,android.view.View,"[0,2273][1080,2408]",false,false,true,id,android:id/navigationBarBackground
